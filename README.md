@@ -50,7 +50,7 @@ This project analyzes a dataset of over 16,000 video games released between 1980
 | `notebook.ipynb` | Full Python analysis (cleaning, processing, visualizations) |
 | `Video_Games_Sales_Cleaned_Final.csv` | Cleaned & processed dataset (19 columns) |
 | `DataAnalysis_Final_P.pbix` | Power BI interactive dashboard |
-| `Presentation_Script.docx` | Slide-by-slide presentation script |
+
 
 ## 📈 Dashboard Preview
 
